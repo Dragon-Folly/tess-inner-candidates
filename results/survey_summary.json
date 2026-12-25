@@ -1,0 +1,109 @@
+{
+ "searches": {
+  "FGK": 4000,
+  "M dwarf": 1561,
+  "TOI host": 391
+ },
+ "total_searches": 5952,
+ "distinct_stars": 5857,
+ "star_sectors": {
+  "FGK": 11862,
+  "M dwarf": 7205,
+  "TOI host": 1800
+ },
+ "scrambled": {
+  "FGK": 1002,
+  "M dwarf": 412,
+  "TOI host": 98
+ },
+ "thresholds": {
+  "7/7.5": {
+   "real": {
+    "FGK": 181,
+    "M dwarf": 95,
+    "TOI host": 360
+   },
+   "distinct_signals": 514,
+   "distinct_stars": 463,
+   "labels": {
+    "TOI/CTOI": 251,
+    "planet": 169,
+    "TCE": 38,
+    "other list": 28,
+    "unlisted": 28
+   },
+   "scrambled": {
+    "FGK": 1,
+    "M dwarf": 2
+   }
+  },
+  "7.5/8": {
+   "real": {
+    "FGK": 175,
+    "M dwarf": 86,
+    "TOI host": 355
+   },
+   "distinct_signals": 498,
+   "distinct_stars": 449,
+   "labels": {
+    "TOI/CTOI": 251,
+    "planet": 168,
+    "TCE": 38,
+    "other list": 24,
+    "unlisted": 17
+   },
+   "scrambled": {}
+  },
+  "7.5/9": {
+   "real": {
+    "FGK": 171,
+    "M dwarf": 80,
+    "TOI host": 348
+   },
+   "distinct_signals": 485,
+   "distinct_stars": 438,
+   "labels": {
+    "TOI/CTOI": 246,
+    "planet": 167,
+    "TCE": 38,
+    "other list": 23,
+    "unlisted": 11
+   },
+   "scrambled": {}
+  },
+  "8/8.5": {
+   "real": {
+    "FGK": 168,
+    "M dwarf": 81,
+    "TOI host": 347
+   },
+   "distinct_signals": 482,
+   "distinct_stars": 437,
+   "labels": {
+    "TOI/CTOI": 246,
+    "planet": 167,
+    "TCE": 37,
+    "other list": 22,
+    "unlisted": 10
+   },
+   "scrambled": {}
+  },
+  "10/12": {
+   "real": {
+    "FGK": 149,
+    "M dwarf": 71,
+    "TOI host": 310
+   },
+   "distinct_signals": 427,
+   "distinct_stars": 397,
+   "labels": {
+    "TOI/CTOI": 214,
+    "planet": 161,
+    "TCE": 33,
+    "other list": 15,
+    "unlisted": 4
+   },
+   "scrambled": {}
+  }
+ }
+}

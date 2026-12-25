@@ -1,0 +1,8 @@
+M: 3122 scrambled light curves of 1561 stars (0 failed) in 720 s
+  S/N>7 SDE>7.5: with cuts 33, without cuts 111
+  S/N>7.5 SDE>8: with cuts 6, without cuts 46
+  S/N>7.5 SDE>9: with cuts 0, without cuts 20
+  S/N>8 SDE>8.5: with cuts 1, without cuts 29
+  S/N>8 SDE>11: with cuts 0, without cuts 12
+  S/N>8.3 SDE>12: with cuts 0, without cuts 7
+  S/N>10 SDE>12: with cuts 0, without cuts 6

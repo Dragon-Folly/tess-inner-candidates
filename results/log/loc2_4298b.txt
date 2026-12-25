@@ -1,0 +1,20 @@
+S3: events [0, 1], template weight 44 bins, 69 control phases; depth at target 176+-101 ppm (1.7s); chi2 110/119; offset E +3.4+-15.7 N +8.1+-15.9 arcsec
+S30: events [73, 75], template weight 44 bins, 74 control phases; depth at target 636+-119 ppm (5.3s); chi2 72/119; offset E -1.8+-4.7 N -9.2+-6.6 arcsec
+S104: events [280], template weight 21 bins, 74 control phases; depth at target 282+-93 ppm (3.0s); chi2 122/119; offset E -0.2+-13.5 N -0.7+-12.7 arcsec
+S105: events [282, 283, 284], template weight 62 bins, 56 control phases; depth at target 346+-103 ppm (3.4s); chi2 124/119; offset E -7.6+-5.6 N -11.9+-10.5 arcsec
+S106: events [285, 287], template weight 41 bins, 65 control phases; depth at target 265+-45 ppm (5.9s); chi2 133/119; offset E +3.4+-3.2 N -0.8+-3.6 arcsec
+S107: events [288, 290], template weight 26 bins, 74 control phases; depth at target 245+-62 ppm (4.0s); chi2 112/119; offset E -4.8+-8.3 N +5.0+-6.1 arcsec
+JOINT (6 sectors): offset E -0.55+-2.01 N +1.29+-1.87 arcsec = 1.40 arcsec; chi2(target) - min = 0.6
+             source  sep     G    rp  dchi2  depth_needed
+4967249906845494144  0.0  9.52  9.07    0.0        0.0003
+4967249906843757568  6.0 15.73 15.22    6.4        0.0940
+4967249872486553600 32.5 16.25 14.88   57.1        0.0685
+4967249872484022400 33.2 16.36 14.88   57.8        0.0688
+4967296803591446400 31.4 18.61 17.88   78.1        1.0900
+4967296704809152512 68.8 16.33 15.81   93.5        0.1610
+4967296807888366720 69.5 11.98 11.52   96.3        0.0031
+4967249803766279680 69.9 16.91 16.31   97.5        0.2572
+injected on target    (0.0 arcsec, G=9.5): recovered offset E +0.0 (sd 2.5) N +0.0 (sd 3.9); chi2(neighbour)-chi2(target): median +16.4, 1-99% +1.2..+41.5
+injected on neighbour (6.0 arcsec, G=15.7): recovered offset E -5.2 (sd 2.6) N +4.2 (sd 3.5); chi2(neighbour)-chi2(target): median -16.7, 1-99% -36.2..+9.2
+separation of the two hypotheses in the injections: d' = 3.76
+observed chi2(neighbour)-chi2(target) = +6.4: fraction of target injections at or below it 0.080; fraction of neighbour injections at or above it 0.0175

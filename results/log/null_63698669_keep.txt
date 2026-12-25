@@ -1,0 +1,7 @@
+real data, same code path: S/N 8.34 SDE 12.11 P 9.55060 jackknife 9.0 n 15
+keep: 2000 scrambles in 298 s; S/N max 8.10, 50/90/99%: [6.55 7.16 7.78]; SDE max 11.16, 50/90/99% [6.87 7.93 9.1 ]
+  S/N>=6.5 and SDE>=7: 583/2000
+  S/N>=7 and SDE>=7.5: 167/2000
+  S/N>=7.5 and SDE>=8: 39/2000
+  S/N>=8 and SDE>=8.5: 3/2000
+  S/N>=8 and SDE>=11: 0/2000

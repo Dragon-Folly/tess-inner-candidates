@@ -1,0 +1,32 @@
+The archive web interface is performing poorly and recovery investigations are ongoing. Please consider using programmatic access: https://www.cosmos.esa.int/web/gaia-users/archive/programmatic-access
+INFO: Query finished. [astroquery.utils.tap.core]
+Getting TessCut for sector 2
+Getting TessCut for sector 29
+Getting TessCut for sector 69
+Getting TessCut for sector 96
+Getting TessCut for sector 106
+Getting TessCut for sector 107
+Estimated missing stellar parameters for 38 of 51 stars from photometry. See the 'params_estimated' column of the .stars dataframe.
+removed, flagged in the TIC: ['63698670', '63698671', '63698679', '63698680']
+target pixel, first sector: [1269.35  551.5 ] aperture centre: [1269.75  551.75]
+         ID     Tmag  sep (arcsec)  fluxratio    tdepth
+0  63698669   9.9312         0.000   0.995137  0.000279
+1  63698668  15.9586        19.589   0.003770  0.073632
+2  63726165  15.2916        67.958   0.000808  0.343717
+run 0: FPP 0.09069 NFPP 0.006375 (29 s)
+          ID scenario      prob
+0   63698669       TP  0.713353
+3   63698669      PTP  0.195062
+6   63698669      STP  0.084156
+16  63698668      NEB  0.006092
+9   63698669      DTP  0.000899
+17  63698668   NEBx2P  0.000191
+19  63726165      NEB  0.000084
+13  63698669      BEB  0.000077
+12  63698669      BTP  0.000070
+20  63726165   NEBx2P  0.000008
+run 1: FPP 0.08524 NFPP 0.007647 (24 s)
+run 2: FPP 0.08141 NFPP 0.006766 (23 s)
+run 3: FPP 0.08213 NFPP 0.006027 (22 s)
+run 4: FPP 0.09971 NFPP 0.007236 (24 s)
+TOI-1892 b: FPP 0.08784 +- 0.0068; NFPP 0.00681 +- 0.00058 (5 runs of 1e6 draws; contrast curve False)

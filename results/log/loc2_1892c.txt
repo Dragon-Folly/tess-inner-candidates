@@ -1,0 +1,14 @@
+S69: events [0], template weight 19 bins, 46 control phases; depth at target 1235+-107 ppm (11.5s); chi2 138/119; offset E +1.6+-1.9 N +2.3+-1.6 arcsec
+S106: events [36], template weight 20 bins, 38 control phases; depth at target 1218+-96 ppm (12.7s); chi2 100/119; offset E +1.2+-1.6 N +0.5+-1.3 arcsec
+S107: events [37], template weight 17 bins, 42 control phases; depth at target 1078+-99 ppm (10.9s); chi2 102/119; offset E -0.1+-1.6 N -1.6+-1.5 arcsec
+JOINT (3 sectors): offset E +0.86+-1.00 N +0.32+-0.86 arcsec = 0.92 arcsec; chi2(target) - min = 0.6
+             source  sep     G    rp  dchi2  depth_needed
+2315199685663097984  0.0 10.42  9.87    0.0        0.0012
+2315199685663098112 18.8 16.44 15.89  217.8        0.2995
+2315199720022836736 67.2 15.70 15.22  408.3        0.1623
+2315246788569242240 72.9 16.22 15.25  408.4        0.1662
+2315246792864634240 87.8 20.74 17.14  411.2        0.9534
+injected on target    (0.0 arcsec, G=10.4): recovered offset E +0.0 (sd 0.9) N +0.0 (sd 1.2); chi2(neighbour)-chi2(target): median +216.3, 1-99% +151.4..+308.5
+injected on neighbour (18.8 arcsec, G=16.4): recovered offset E +11.0 (sd 0.7) N -14.7 (sd 1.0); chi2(neighbour)-chi2(target): median -553.5, 1-99% -713.0..-402.5
+separation of the two hypotheses in the injections: d' = 14.60
+observed chi2(neighbour)-chi2(target) = +217.8: fraction of target injections at or below it 0.515; fraction of neighbour injections at or above it 0.0000

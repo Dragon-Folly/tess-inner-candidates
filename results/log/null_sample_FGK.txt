@@ -1,0 +1,8 @@
+FGK: 8000 scrambled light curves of 4000 stars (0 failed) in 352 s
+  S/N>7 SDE>7.5: with cuts 19, without cuts 195
+  S/N>7.5 SDE>8: with cuts 8, without cuts 111
+  S/N>7.5 SDE>9: with cuts 5, without cuts 75
+  S/N>8 SDE>8.5: with cuts 5, without cuts 62
+  S/N>8 SDE>11: with cuts 3, without cuts 31
+  S/N>8.3 SDE>12: with cuts 1, without cuts 22
+  S/N>10 SDE>12: with cuts 1, without cuts 13

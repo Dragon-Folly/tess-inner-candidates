@@ -1,0 +1,8 @@
+TOI: 7820 scrambled light curves of 391 stars (0 failed) in 572 s
+  S/N>7 SDE>7.5: with cuts 34, without cuts 219
+  S/N>7.5 SDE>8: with cuts 12, without cuts 102
+  S/N>7.5 SDE>9: with cuts 2, without cuts 48
+  S/N>8 SDE>8.5: with cuts 4, without cuts 62
+  S/N>8 SDE>11: with cuts 0, without cuts 24
+  S/N>8.3 SDE>12: with cuts 0, without cuts 22
+  S/N>10 SDE>12: with cuts 0, without cuts 22

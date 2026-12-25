@@ -1,0 +1,68 @@
+[
+ {
+  "sector": 3,
+  "n_control": 68,
+  "improvement": 4.785504813800529,
+  "target_minus_best": 1.5674130647732056,
+  "offset_arcsec": 10.500000000000037,
+  "noise_improvement_ge": 0.29411764705882354,
+  "injected_target_minus_best_ge": 0.5882352941176471,
+  "injected_target_minus_best_90": 13.143744118847103,
+  "noise_improvement_90": 14.08647960019404
+ },
+ {
+  "sector": 30,
+  "n_control": 74,
+  "improvement": 29.29291782082197,
+  "target_minus_best": 1.591968171076644,
+  "offset_arcsec": 11.597629068046604,
+  "noise_improvement_ge": 0.02702702702702703,
+  "injected_target_minus_best_ge": 0.6351351351351351,
+  "injected_target_minus_best_90": 9.77017406791123,
+  "noise_improvement_90": 12.952066686529228
+ },
+ {
+  "sector": 104,
+  "n_control": 74,
+  "improvement": 10.651451915011279,
+  "target_minus_best": 1.671864191531938,
+  "offset_arcsec": 9.680521680157563,
+  "noise_improvement_ge": 0.0945945945945946,
+  "injected_target_minus_best_ge": 0.5135135135135135,
+  "injected_target_minus_best_90": 8.379308928757789,
+  "noise_improvement_90": 8.939705540396528
+ },
+ {
+  "sector": 105,
+  "n_control": 56,
+  "improvement": 14.603822540393637,
+  "target_minus_best": 3.6343447635228046,
+  "offset_arcsec": 11.161653103371352,
+  "noise_improvement_ge": 0.03571428571428571,
+  "injected_target_minus_best_ge": 0.35714285714285715,
+  "injected_target_minus_best_90": 10.751662954180247,
+  "noise_improvement_90": 10.714720575330816
+ },
+ {
+  "sector": 106,
+  "n_control": 65,
+  "improvement": 35.66208662557264,
+  "target_minus_best": 1.1461165650665635,
+  "offset_arcsec": 3.320391543176819,
+  "noise_improvement_ge": 0.0,
+  "injected_target_minus_best_ge": 0.47692307692307695,
+  "injected_target_minus_best_90": 6.480983950559491,
+  "noise_improvement_90": 7.4577684480486495
+ },
+ {
+  "sector": 107,
+  "n_control": 74,
+  "improvement": 16.746161314613815,
+  "target_minus_best": 2.8173181183286573,
+  "offset_arcsec": 10.341300691885904,
+  "noise_improvement_ge": 0.0,
+  "injected_target_minus_best_ge": 0.21621621621621623,
+  "injected_target_minus_best_90": 4.869866420651133,
+  "noise_improvement_90": 7.519486530955384
+ }
+]
