@@ -98,3 +98,21 @@ class Skyline:
             if g.sum() < 5: out.append((np.nan, 0)); continue
             u, inv = np.unique(s[g], return_inverse=True); m = np.bincount(inv, z[g])/np.sqrt(np.bincount(inv)); out.append((float(np.mean(m < zcut)), len(u)))
         return np.array(out)
+
+
+CUTS = ("n_tr", "snr_wo_best", "dur_ratio", "ms_ter", "ms_pos", "ms_fred", "odd_even_sigma", "f_edge")
+
+
+def cut_tests(x):
+    """Quality cuts of the survey, one by one, for a table with one detection per row (columns snr_pink and CUTS). True means passed; the keys name the failure."""
+    return {"fewer than three transits": x.n_tr >= 3,
+            "one transit carries the signal": (x.snr_wo_best > 5) & (x.snr_wo_best > 0.82*np.sqrt((x.n_tr - 1).clip(lower=0)/x.n_tr.clip(lower=1))*x.snr_pink),
+            "duration implausible": x.dur_ratio.between(0.25, 1.25),
+            "comparable dip or brightening elsewhere": (x.ms_ter/x.ms_fred < 0.62*x.snr_pink) & (x.ms_pos/x.ms_fred < 0.75*x.snr_pink),
+            "odd and even depths differ": ~(x.odd_even_sigma > 3.5),
+            "half of the transits next to gaps": x.f_edge < 0.5}
+
+
+def cuts(x):
+    """All quality cuts together."""
+    return np.logical_and.reduce(list(cut_tests(x).values()))

@@ -1,8 +1,8 @@
 """Survey bookkeeping from the per-star search files: distinct stars, signals that pass the quality cuts, and how often scrambled light curves do the same.
 Writes results/survey_real.csv, results/survey_null.csv and results/survey_summary.json. The same cuts are applied to real and scrambled data."""
 import json, glob, pathlib, numpy as np, pandas as pd
+from transitsearch.vet import cuts
 DIRS = (("fgk", "FGK"), ("mdwarf2", "M dwarf"), ("toihost", "TOI host")); PKL = {"fgk": "fgk", "mdwarf2": "md", "toihost": "toihost"}
-def cuts(x): return (x.n_tr >= 3) & (x.snr_wo_best > 0.82*np.sqrt((x.n_tr - 1).clip(lower=0)/x.n_tr.clip(lower=1))*x.snr_pink) & (x.snr_wo_best > 5) & x.dur_ratio.between(0.25, 1.25) & (x.ms_ter/x.ms_fred < 0.62*x.snr_pink) & (x.ms_pos/x.ms_fred < 0.75*x.snr_pink) & ~(x.odd_even_sigma > 3.5) & (x.f_edge < 0.5)
 stars, scr, sectors, real, null = {}, {}, {}, [], []
 for d, lab in DIRS:
     lst = pd.read_pickle(f"results/{PKL[d]}_detections.pkl").drop_duplicates(["tic", "k"]).set_index(["tic", "k"]).lab.fillna("")

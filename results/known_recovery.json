@@ -1,1 +1,1 @@
-{"n": 439, "same": 381, "harmonic": 29, "missed": {"ephemeris": 14, "outranked": 12, "below limit": 3}}
+{"n": 439, "peak": 381, "peak_harmonic": 29, "after_cuts": 361, "after_cuts_harmonic": 8, "lost_to_cuts": 41, "lost_by_odd_even": 34, "no_peak": {"ephemeris": 14, "outranked": 12, "below limit": 3}}
