@@ -73,9 +73,9 @@ The two systems in this paper look alike. Each has a known transiting candidate 
 = Data and stars
 We used the 2-minute light curves (PDCSAP flux) made by SPOC, from the public copy of the MAST archive on Amazon Web Services, and kept only measurements with a quality flag of zero. We searched three samples:
 
-- *FGK dwarfs.* The 4,000 stars brighter than $T = 12$ with data in Sectors 97--109 for which we expected the new data to help most (11,862 star-sectors).
-- *M dwarfs.* 1,561 stars with $T < 12.6$ and $T_"eff" < 4100$ K for which a 1.25 #Re planet on a 3-day orbit should reach a signal-to-noise ratio (S/N) of 7 (7,205 star-sectors).
-- *TOI hosts.* 391 hosts of TESS Objects of Interest that have not been retired, with data in Sectors 106--109 (1,800 star-sectors).
+- *FGK dwarfs.* The 4,000 stars with $T < 12$, $T_"eff" = 4100$--6700 K, radii of 0.5--1.45 $R_dot.o$ and data in Sectors 97--109 for which we expected the new data to help most (11,862 star-sectors).
+- *M dwarfs.* 1,561 stars with $T < 12.6$ and $T_"eff" < 4100$ K, at least two sectors of data and at least 15% of them from Sectors 97--109, for which a 1.25 #Re planet on a 3-day orbit should reach a signal-to-noise ratio (S/N) of 7 (7,205 star-sectors).
+- *TOI hosts.* 391 hosts of TESS Objects of Interest that have not been retired, with $T < 13$, radii below 1.8 $R_dot.o$, at least two sectors of data and at least 8% of them from Sectors 106--109 (1,800 star-sectors).
 
 Ninety-five stars belong to two samples, which leaves 5,857 different stars. Stellar parameters come from the TESS Input Catalog #cp("stassun"). @stars lists those of the two hosts discussed here.
 
@@ -97,20 +97,22 @@ Ninety-five stars belong to two samples, which leaves 5,857 different stars. Ste
 = Search method <method>
 *Cleaning.* We removed upward outliers (flares and cosmic rays) more than $4 sigma$ above a running median and never clipped dips. The flux was averaged into 10-minute bins (6 minutes for M dwarfs) and divided by a biweight trend #cp("hippke") with a window of 0.75 d (0.4 d for M dwarfs). We then trimmed both ends of each spacecraft orbit, where scattered light and temperature changes can imitate transits: always the first and last 0.08 d, and up to 1.2 d for as long as the hourly mean stays more than $3.5 sigma$ from zero. In a test on the M-dwarf sample this cut the number of false alarms in 412 scrambled light curves from 14 to 2, while the number of detections in the real data rose from 89 to 95.
 
-*Transit search.* We ran a box least-squares search #cp("kovacs") for periods between 0.5 and 25 d (16 d for M dwarfs) on the frequency grid of #ct("ofir"), with box lengths tied to the density of each star. Up to three signals were taken per star, masking each before looking for the next. The S/N we quote is the transit depth over its uncertainty, after that uncertainty has been increased for correlated noise #cp("pont") and for the scatter of equally long dips at all other phases. The signal detection efficiency (SDE) measures how far a peak stands above the rest of the periodogram.
+*Transit search.* We ran a box least-squares search #cp("kovacs") for periods between 0.5 and 25 d (0.25 and 16 d for M dwarfs) on the frequency grid of #ct("ofir"), with box lengths tied to the density of each star. Up to three signals (four for M dwarfs) were taken per star, masking each before looking for the next. The S/N we quote is the transit depth over its uncertainty, after that uncertainty has been increased for correlated noise #cp("pont") or for the scatter of equally long dips at all other phases, whichever is larger. The signal detection efficiency (SDE) measures how far a peak stands above the rest of the periodogram.
 
-*Selection.* A detection must have S/N > 7 and SDE > 7.5 (8 for M dwarfs) and pass cuts similar to those used for Kepler #cp("thompson"): at least three transits; S/N above 5 without the best transit; a duration between 0.25 and 1.25 times that of a central transit; odd and even depths within $3.5 sigma$; no comparable dip or brightening at another phase; and fewer than half of the transits next to a gap.
+*Selection.* A detection must have S/N > 7 and SDE > 7.5 (8 for M dwarfs) and pass cuts similar to those used for Kepler #cp("thompson"): at least three transits; without the best transit, an S/N above 5 and above 82% of what the remaining transits should give; a duration between 0.25 and 1.25 times that of a central transit; odd and even depths within $3.5 sigma$; at other phases, no dip above 62% and no brightening above 75% of the signal; and fewer than half of the transits within 0.5 d of a data gap.
 
 *Scrambled light curves.* To measure how often noise passes these cuts, we shifted the flux of every sector by a random amount and repeated the whole search. This keeps the noise and the gaps but destroys any signal that repeats from sector to sector. We did this #V.null.total times: twice for every FGK and M dwarf and #V.null.per_star.TOI times for every TOI host, with thousands more for the two stars discussed below.
 
-*Checks.* On the light curves of the two stars below, our reference code agrees with the Astropy implementation #cp("astropy") to 2% in S/N at the best period, and the faster version used for the survey agrees with our reference code to 3%. Run blindly on 12 TOI hosts with 15 to 44 sectors of data, the search recovered 20 of 21 known signals, among them TOI-700 b, c, d and e and L 98-59 b, c and d; it missed TOI-2069.01. The TOIs already known in our samples give a broader test. Of 439 with an expected S/N above 15, the survey recovered 410, 29 of them at a simple multiple or fraction of the listed period. Of the 29 misses, 14 have a listed period that the light curve does not support, three fell just below our limits, and 12 were outranked by other peaks. The last group includes the planets LTT 1445 A b and TOI-540 b, because the search examined only the three highest peaks of each periodogram.
+*Checks.* On the light curves of the two stars below, our reference code agrees with the Astropy implementation #cp("astropy") to 2% in S/N at the best period, and the faster version used for the survey agrees with our reference code to 3%. Run blindly on 12 TOI hosts with 15 to 44 sectors of data, and without the cuts, the search found 20 of 21 known signals, among them TOI-700 b, c, d and e and L 98-59 b, c and d; it missed TOI-2069.01.
+
+The TOIs already known in our samples test the whole procedure. Of 439 with an expected S/N above 15, 410 gave a peak above our limits, 29 of them at a simple multiple or fraction of the listed period, and 369 (84%) also passed the cuts. The odd--even test removed 34 of the 41 lost at that stage, 21 of them because the search had picked half of the true period. Of the 29 without a peak, 14 have a listed period that the light curve does not support, three fell just below our limits, and 12 were outranked by other peaks. The last group includes the planets LTT 1445 A b and TOI-540 b, because the search examined only the three highest peaks of each periodogram.
 
 = What the survey found <survey>
-At the lowest thresholds there are 514 different signals on 463 stars, of which the scrambled data predict about #V.null.rows.at("7/7.5").expected to be false alarms (@thresholds).
+At the lowest thresholds, 514 different signals on 463 stars pass all the cuts, of which the scrambled data predict about #V.null.rows.at("7/7.5").expected to be false alarms (@thresholds).
 
 Of the 514 signals, #V.labels.planet match known planets, #V.labels.at("TOI/CTOI") match TESS or community candidates, #V.labels.TCE match SPOC threshold-crossing events, and #V.labels.at("other list") match other public lists. The remaining #V.labels.unlisted matched nothing automatically. We examined each one (Appendix B): 19 fail a test, five turned out to be listed elsewhere, and four are too weak to claim. The 23 that we drop are about as many as the scrambled data predict. The survey therefore produced no signal that we can both defend and call new. The two systems below are the ones where we could add most.
 
-#figure(placement: auto, caption: [Detections in the survey at different thresholds. A signal found in two samples counts once under "different". The last column is the number of false alarms to expect among them, from the scrambled light curves. For M dwarfs the first line uses SDE > 8.],
+#figure(placement: auto, caption: [Survey signals that pass all cuts, at different thresholds. A signal found in two samples counts once under "different". The last column is the number of false alarms to expect among them, from the scrambled light curves. For M dwarfs the first line uses SDE > 8.],
   text(8.6pt, table(columns: (auto, 0.9fr, 0.9fr, 0.9fr, 1.5fr, 1.8fr), align: center, tl,
     table.header([*S/N / SDE*], [*FGK*], [*M*], [*TOI*], [*different*], [*false alarms*]), ml,
     ..V.thresholds.flatten().map(x => [#x]), tl))) <thresholds>
@@ -145,15 +147,15 @@ We fitted this signal and TOI-1892.02 together (@fold1892), with transit shapes 
     [$Delta chi^2$], [#V.fit1892.dchi2_b], [#V.fit1892.dchi2_c], [#V.fit4298.dchi2_b], [#V.fit4298.dchi2_c], tl))) <fit>
 
 == Is it a false alarm?
-*Scrambled data.* We searched 4,000 scrambled copies of this light curve, half with the 9.55-d transits left in and half with them masked. The highest S/N was 8.17 and the highest SDE 11.2, against 8.34 and 12.1 in the real data (@false\a). In a survey of this size, accidents of that strength do occur: 3 of the #V.null.total scrambled light curves reach S/N 8 and SDE 11 and pass the cuts. All three are FGK dwarfs, and all line up just three dips deeper than 1,000 ppm. None came from the TOI hosts, the sample in which this signal was found (#V.null.n.TOI scrambles of 391 stars), and this signal has 15 shallow transits of equal depth.
+*Scrambled data.* We searched 4,000 scrambled copies of this light curve, half with the 9.55-d transits left in and half with them masked. The highest S/N was 8.17 and the highest SDE 11.2, against 8.34 and 12.1 in the real data (@false\a). In a survey of this size, accidents of that strength do occur: 4 of the #V.null.total scrambled light curves reach S/N 8 and SDE 11 and pass the cuts. In three of them, all FGK dwarfs, just three dips deeper than 1,000 ppm line up. The fourth is TOI-178, where the two deepest dips are real transits of planets f and g, which the survey had not found and masked. The signal of TOI-1892 has 15 shallow transits of equal depth.
 
 *Prediction.* Sectors 2, 29, 69 and 96 alone give 9.55061 d as their best period, at an S/N of only 6.6. The transits this predicts for Sectors 106 and 107 are there, with a depth of $325 plus.minus 54$ ppm ($6.1 sigma$; @vet1892\d), and none of 4,000 random phases is as deep. The same works backwards: within the uncertainty of the period found in Sectors 106 and 107 alone (9.5493 d), the older sectors show a $6.6 sigma$ signal, where 1,000 shifted copies reach at most $5.3 sigma$. We chose this star after seeing all six sectors, so these tests are not fully independent of the detection.
 
 *Individual transits.* All 15 transits have the same depth within their errors ($chi^2 = 6.9$ for 14 degrees of freedom). The five that lie within 0.75 d of a data gap, where instrumental trends are strongest, average $277 plus.minus 41$ ppm and the other ten $283 plus.minus 28$ ppm.
 
-*Sensitivity.* We injected 1,800 artificial transits into the 2-minute data and repeated the search (@inj). Planets larger than 1.8 #Re were recovered in 660 of 662 cases at periods below 17 d. Between 7 and 13 d we recovered none of 33 planets of 1.1--1.3 #Re, 8 of 22 of 1.3--1.55 #Re, the size of this candidate, and 24 of 25 of 1.55--1.8 #Re. The signal therefore sits at the edge of what these data can show, and its depth may be somewhat overestimated, as is usual for signals found near a threshold.
+*Sensitivity.* We injected 1,800 artificial transits into the 2-minute data and repeated the search (@inj). At periods below 17 d, 660 of 662 planets larger than 1.8 #Re were detected and 625 also passed the cuts; most of the others had been found at half their period. Between 7 and 13 d we recovered none of 33 planets of 1.1--1.3 #Re, 8 of 22 of 1.3--1.55 #Re, the size of this candidate, and 24 of 25 of 1.55--1.8 #Re. The signal therefore sits at the edge of what these data can show, and its depth may be somewhat overestimated, as is usual for signals found near a threshold.
 
-#figure(placement: auto, scope: "parent", image("../figures/injection_recovery.pdf", width: 100%), caption: [Sensitivity of the search in the light curve of TOI-1892. *(a)* Percentage of artificial transits recovered with S/N above 7.5 and SDE above 8. The star marks the 9.55-d signal. *(b)* The same for periods of 7 to 13 d, with the number recovered out of the number injected. The orange band is the radius of the candidate.]) <inj>
+#figure(placement: auto, scope: "parent", image("../figures/injection_recovery.pdf", width: 100%), caption: [Sensitivity of the search in the light curve of TOI-1892. *(a)* Percentage of artificial transits recovered with S/N above 7.5 and SDE above 8 that pass all cuts. The star marks the 9.55-d signal. *(b)* The same for periods of 7 to 13 d, with the number recovered out of the number injected. The orange band is the radius of the candidate.]) <inj>
 
 #figure(placement: auto, scope: "parent", image("../figures/vetting_toi1892.pdf", width: 100%), caption: [Tests of the 9.55-d signal of TOI-1892. *(a)* Odd and even transits. *(b)* Flux around orbital phase 0.5, where an eclipsing binary could show a second eclipse. *(c)* Depth in each sector; the band is the average. *(d)* The period found in the first four sectors predicts the transits in the last two.]) <vet1892>
 
@@ -197,7 +199,7 @@ The 9.995-d signal is also known. #gh("eumemic/exoplanets") listed it as a candi
 The catalogue describes the star as a late F dwarf. A fit to a CHIRON spectrum on ExoFOP gives a cooler star with a much lower gravity (5,390 K, $log g = 3.24$). Such a low gravity does not fit the brightness and distance of the star, as the tess-hunt study also notes. If only the lower temperature were right, the star would measure 1.56 $R_dot.o$ and the radii of both candidates would rise by 28%.
 
 == Results
-The survey found the signal with S/N 11.8 and SDE 14.6. It is the highest peak once TOI-4298.01 is masked (@pg4298; S/N 11.5, SDE 16.4), and 13 transits are covered. The joint fit (@fold4298, @fit) gives a radius of $2.10 plus.minus 0.13$ #Re. None of 1,000 scrambled light curves exceeds S/N 8.2. Sectors 104--107 alone give a period of 9.9923 d with S/N 9.8, and within the uncertainty of that period Sectors 3 and 30 contain the signal at 9.99498 d and $7.4 sigma$; 1,000 shifted copies reach at most $6.8 sigma$. Sectors 3 and 30 are too short to find it on their own.
+The survey found the signal with S/N 11.8 and SDE 14.6. It is the highest peak once TOI-4298.01 is masked (@pg4298; S/N 11.5, SDE 16.4). The light curve (@lc4298) covers 13 transits. The joint fit (@fold4298, @fit) gives a radius of $2.10 plus.minus 0.13$ #Re. None of 1,000 scrambled light curves exceeds S/N 8.2. Sectors 104--107 alone give a period of 9.9923 d with S/N 9.8, and within the uncertainty of that period Sectors 3 and 30 contain the signal at 9.99498 d and $7.4 sigma$; 1,000 shifted copies reach at most $6.8 sigma$. Sectors 3 and 30 are too short to find it on their own.
 
 In the detrended light curve the odd and even transits differ by 2--$3 sigma$. The cause is the last transit, which overlaps one of TOI-4298.01. When both are fitted together the depths agree to $1.2 sigma$ (@vet4298\a).
 
@@ -237,7 +239,7 @@ This work uses data from the TESS mission, funded by NASA's Science Mission Dire
 
 #heading(numbering: none)[References]
 #{
-  set text(8.5pt); set par(hanging-indent: 1em, justify: false, spacing: 0.55em)
+  set text(8.2pt); set par(hanging-indent: 1em, justify: false, spacing: 0.5em)
   for (k, r) in refs.pairs().sorted(key: p => p.at(1).at(0) + p.at(1).at(1)) [#r.at(2). #link("https://doi.org/" + r.at(3))[doi:#r.at(3)] #parbreak()]
 }
 
@@ -245,7 +247,7 @@ This work uses data from the TESS mission, funded by NASA's Science Mission Dire
 #set heading(numbering: "A.1", supplement: [Appendix])
 = Decisions log
 #figure(caption: [Main choices and the reasons for them.], kind: table,
-  text(8.3pt, table(columns: (1fr, 1.9fr), align: left, tl, table.header([*Choice*], [*Reason*]), ml,
+  text(8pt, table(columns: (1.1fr, 1.9fr), align: left, tl, table.header([*Choice*], [*Reason*]), ml,
     [SPOC 2-minute PDCSAP flux from the public AWS copy of MAST], [No local files were supplied. This is the best-calibrated TESS product, with the longest coverage, and needs no login.],
     [Stars with data in Sectors 97--109], [They hold data that public SPOC multi-sector searches had not used.],
     [Quality flag = 0 only], [Strict, but it costs few measurements and removes most pointing and scattered-light problems.],
@@ -253,7 +255,7 @@ This work uses data from the TESS mission, funded by NASA's Science Mission Dire
     [10-minute bins (6 for M dwarfs)], [Still several points across the shortest expected transit, at a fraction of the computing time.],
     [Biweight trend, 0.75 d (0.4 d)], [At least three times the longest transit expected for a typical star of the sample. Windows from 0.6 to 1.5 d change the S/N of the TOI-1892 signal only between 8.7 and 9.8.],
     [Trimming of orbit ends], [Ramps at the ends of orbits caused most false alarms in scrambled data.],
-    [Periods 0.5--25 d (0.5--16 d)], [Below 0.5 d few planets exist; the upper limit keeps at least three transits in most light curves.],
+    [Periods 0.5--25 d (0.25--16 d for M dwarfs)], [Few planets have shorter periods; the upper limit keeps at least three transits in most light curves.],
     [Box lengths from the stellar density], [Avoids unphysical durations, which are mostly noise or binaries.],
     [Thresholds S/N 7, SDE 7.5 (8 for M dwarfs)], [Set with scrambled data (@thresholds).],
     [Depths from the joint fit], [Box depths depend on the detrending; the joint fit carries that uncertainty.],
@@ -263,10 +265,10 @@ This work uses data from the TESS mission, funded by NASA's Science Mission Dire
 
 *Earlier steps.* Before the survey we tested the method on 12 TOI hosts with long coverage (@method) and looked at 21 SPOC events that are in no TOI list. We claim no signal from either set.
 
-*Mistakes found and corrected on the way.* The first TRICERATOPS run returned a probability of exactly 1 because the flux had been passed relative to 0 and not to 1. An early label called the Sector 3 and 30 data of TOI-4298 the discovery set, although they do not reveal the signal alone. A first count of 5,952 stars included 95 stars twice. The limit for M dwarfs was first quoted as SDE 7.5, but their search had stopped at 8. We first blamed the timing anomaly of TOI-4298.01 on its Sector 30 transit alone, until a check showed that Sector 3 could equally be the odd one.
+*Mistakes found and corrected.* The first TRICERATOPS run returned a probability of exactly 1 because the flux had been passed relative to 0 and not to 1. A first count of 5,952 stars included 95 stars twice. The limit for M dwarfs was first quoted as SDE 7.5 instead of 8. We first blamed the timing anomaly of TOI-4298.01 on its Sector 30 transit alone, although Sector 3 could equally be the odd one. The first public version of this paper, of the same date, gave the recovery rates of known TOIs and of artificial transits before the quality cuts (410 of 439 TOIs instead of 369), left out some limits of the samples and of the M-dwarf search, and counted false alarms from one search pass per scrambled light curve (19 expected instead of 20).
 
 = Signals not matched to a list
-#figure(caption: [All survey signals that pass the lowest thresholds and matched no list automatically. "Depths differ" means that equal transit depths are rejected with $p < 0.002$.],
+#figure(caption: [All survey signals that pass the cuts at the lowest thresholds and matched no list automatically. "Depths differ" means that equal transit depths are rejected with $p < 0.002$.],
   text(7.4pt, table(columns: (auto, auto, auto, auto, auto, 1fr), align: (left, right, right, right, right, left), inset: (x: 2.6pt, y: 2.1pt), tl,
     table.header([*TIC*], [*P (d)*], [*ppm*], [*S/N*], [*SDE*], [*Verdict*]), ml,
     ..V.unlisted.map(r => ([#r.at(0)], [#r.at(1)], [#r.at(2)], [#r.at(3)], [#r.at(4)], [#r.at(6)])).flatten(), tl))) <unl>
@@ -293,6 +295,4 @@ Our search also recovered the signals in @rec, which others reported first. None
     [TIC 305518740], [14.675], [Claybrook (#zen(25560509))],
     [TIC 351339274], [4.225], [Tripp (#zen(23485707))], tl))) <rec>
 
-= Light curve of TOI-4298
 #figure(placement: auto, scope: "parent", image("../figures/lightcurve_toi4298.pdf", width: 100%), caption: [As @lc1892, for TOI-4298. In Sector 107 the last transits of both signals overlap. Two further single dips, at 2116.5 and 4236.9, are explained by neither.]) <lc4298>
-@lc4298 shows the full light curve of TOI-4298.

@@ -52,7 +52,7 @@ Predicted transit times for 2027 are in [results/next_transits.csv](results/next
 **Overall confidence**
 
 - *TOI-4298, 9.995 d:* high that the dips are real and periodic; the open question is whether they belong to the target or to the faint star 6″ away.
-- *TOI-1892, 9.55 d:* moderate. It passes every false-alarm test, but its S/N of 8–9 is at the edge of what the data can show. In a survey of this size, one or two chance signals of that strength are expected (the simulated ones all lined up just three deep dips; this signal has 15 shallow ones). The phase-0.5 result should be checked again with new data.
+- *TOI-1892, 9.55 d:* moderate. It passes every false-alarm test, but its S/N of 8–9 is at the edge of what the data can show. In a survey of this size, one or two chance signals of that strength are expected. The simulated ones lined up just three deep dips or contained real transits of other planets, while this signal has 15 shallow transits. The phase-0.5 result should be checked again with new data.
 
 **By-product.** The outer candidate TOI-4298.01 does not keep a constant period (χ² = 80 for 4 degrees of freedom). This was first shown on ExoFOP on 2 December 2026 and is confirmed here.
 
@@ -68,15 +68,15 @@ What this work adds is an independent detection of both and one complete, docume
 | Choice | Value | Why |
 |---|---|---|
 | Data source | SPOC 2-minute PDCSAP flux, public AWS copy of MAST | No local files were supplied; best-calibrated TESS product, no login needed |
-| Targets | 4,000 FGK dwarfs, 1,561 M dwarfs, 391 TOI hosts | All have data in Sectors 97–109, which public SPOC multi-sector searches had not used |
+| Targets | 4,000 FGK dwarfs, 1,561 M dwarfs, 391 TOI hosts | All have data in Sectors 97–109, which public SPOC multi-sector searches had not used; the paper lists the exact limits of each sample |
 | Bad data | quality flag = 0 only | Strict, but costs few measurements |
 | Outliers | clipped upwards only, 4σ | Removes flares and can never remove a transit |
 | Binning | 10 min (6 min for M dwarfs) | Several points across the shortest expected transit, much less computing |
 | Detrending | biweight, 0.75 d (0.4 d for M dwarfs) | At least three times the longest expected transit |
 | Orbit ends | trimmed adaptively, 0.08–1.2 d | Ramps there caused most false alarms |
-| Period grid | 0.5–25 d (0.5–16 d for M dwarfs), Ofir (2014) spacing | Keeps at least three transits in most light curves and loses none between grid points |
-| Box lengths | 0.4–1.1 × the duration expected from the star's density | Avoids unphysical durations |
-| Thresholds | S/N > 7, SDE > 7.5 (8 for M dwarfs), plus shape cuts | Set with scrambled data: at these limits 19 ± 3 false alarms are expected among the 514 signals found |
+| Period grid | 0.5–25 d (0.25–16 d for M dwarfs), Ofir (2014) spacing | Keeps at least three transits in most light curves and loses none between grid points |
+| Box lengths | 0.4–1.05 × the duration expected from the star's density | Avoids unphysical durations |
+| Thresholds | S/N > 7, SDE > 7.5 (8 for M dwarfs), plus shape cuts | Set with scrambled data: at these limits 20 ± 3 false alarms are expected among the 514 signals found |
 | Fit | both signals together, a free baseline for each transit | Carries the detrending uncertainty into the errors |
 | Wording | "candidate", not "planet" | The limits for validation are not met |
 
@@ -88,6 +88,7 @@ What this work adds is an independent detection of both and one complete, docume
 - The search limit for M dwarfs was first quoted as SDE 7.5; it was 8.
 - A first, smaller scramble test showed no false alarms above S/N 7.5 and SDE 8; the larger one (18,942 light curves) shows that about 8 are expected.
 - The timing anomaly of TOI-4298.01 was first blamed on the Sector 30 transit alone; Sector 3 could equally be the odd one.
+- The first public version of the paper and README (same date) gave the recovery rates before the quality cuts. After the cuts, the survey recovers 369 of 439 known candidates with an expected S/N above 15, not 410. It also left out some limits of the samples and of the M-dwarf search, and counted false alarms from one search pass per scrambled light curve (19 expected instead of 20).
 
 ## 7. What would settle it
 

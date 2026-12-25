@@ -23,9 +23,9 @@ Both periods were public before this work. [eumemic/exoplanets](https://github.c
 
 ## How reliable is the search?
 
-- It recovered 410 of the 439 known TESS candidates in the sample that should have an S/N above 15 ([list](results/known_recovery.csv)).
-- 18,942 scrambled light curves predict 19 ± 3 false alarms among the 514 signals found. At the strength of the TOI-1892 signal, one or two are expected in the whole survey.
-- Every signal that matched no public list is in [this table](results/unlisted_diagnostics.csv), with the reason it was dropped.
+- Of the 439 known TESS candidates in the sample that should have an S/N above 15, it recovered 369 (84%). Another 41 were detected but failed one of the quality cuts, and 29 were not detected ([list](results/known_recovery.csv)).
+- 18,942 scrambled light curves predict 20 ± 3 false alarms among the 514 signals found. At the strength of the TOI-1892 signal, one or two are expected in the whole survey.
+- Every signal that passed the cuts but matched no public list automatically is in [this table](results/unlisted_diagnostics.csv), with our verdict on it.
 
 ## What is here
 
