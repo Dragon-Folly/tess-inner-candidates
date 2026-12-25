@@ -1,0 +1,700 @@
+[
+{
+"sector": 1,
+"stamp": "2018206045859",
+"cad": "0120",
+"targets": 15905
+},
+{
+"sector": 2,
+"stamp": "2018234235059",
+"cad": "0121",
+"targets": 16006
+},
+{
+"sector": 3,
+"stamp": "2018263035959",
+"cad": "0123",
+"targets": 16006
+},
+{
+"sector": 4,
+"stamp": "2018292075959",
+"cad": "0124",
+"targets": 20006
+},
+{
+"sector": 5,
+"stamp": "2018319095959",
+"cad": "0125",
+"targets": 20006
+},
+{
+"sector": 6,
+"stamp": "2018349182500",
+"cad": "0126",
+"targets": 20006
+},
+{
+"sector": 7,
+"stamp": "2019006130736",
+"cad": "0131",
+"targets": 20006
+},
+{
+"sector": 8,
+"stamp": "2019032160000",
+"cad": "0136",
+"targets": 20006
+},
+{
+"sector": 9,
+"stamp": "2019058134432",
+"cad": "0139",
+"targets": 20006
+},
+{
+"sector": 10,
+"stamp": "2019085135100",
+"cad": "0140",
+"targets": 20006
+},
+{
+"sector": 11,
+"stamp": "2019112060037",
+"cad": "0143",
+"targets": 20006
+},
+{
+"sector": 12,
+"stamp": "2019140104343",
+"cad": "0144",
+"targets": 20006
+},
+{
+"sector": 13,
+"stamp": "2019169103026",
+"cad": "0146",
+"targets": 20006
+},
+{
+"sector": 14,
+"stamp": "2019198215352",
+"cad": "0150",
+"targets": 20006
+},
+{
+"sector": 15,
+"stamp": "2019226182529",
+"cad": "0151",
+"targets": 20006
+},
+{
+"sector": 16,
+"stamp": "2019253231442",
+"cad": "0152",
+"targets": 20006
+},
+{
+"sector": 17,
+"stamp": "2019279210107",
+"cad": "0161",
+"targets": 20006
+},
+{
+"sector": 18,
+"stamp": "2019306063752",
+"cad": "0162",
+"targets": 20006
+},
+{
+"sector": 19,
+"stamp": "2019331140908",
+"cad": "0164",
+"targets": 20006
+},
+{
+"sector": 20,
+"stamp": "2019357164649",
+"cad": "0165",
+"targets": 20006
+},
+{
+"sector": 21,
+"stamp": "2020020091053",
+"cad": "0167",
+"targets": 20006
+},
+{
+"sector": 22,
+"stamp": "2020049080258",
+"cad": "0174",
+"targets": 20006
+},
+{
+"sector": 23,
+"stamp": "2020078014623",
+"cad": "0177",
+"targets": 20006
+},
+{
+"sector": 24,
+"stamp": "2020106103520",
+"cad": "0180",
+"targets": 20005
+},
+{
+"sector": 25,
+"stamp": "2020133194932",
+"cad": "0182",
+"targets": 20006
+},
+{
+"sector": 26,
+"stamp": "2020160202036",
+"cad": "0188",
+"targets": 20006
+},
+{
+"sector": 27,
+"stamp": "2020186164531",
+"cad": "0189",
+"targets": 20006
+},
+{
+"sector": 28,
+"stamp": "2020212050318",
+"cad": "0190",
+"targets": 20005
+},
+{
+"sector": 29,
+"stamp": "2020238165205",
+"cad": "0193",
+"targets": 20006
+},
+{
+"sector": 30,
+"stamp": "2020266004630",
+"cad": "0195",
+"targets": 20005
+},
+{
+"sector": 31,
+"stamp": "2020294194027",
+"cad": "0198",
+"targets": 20005
+},
+{
+"sector": 32,
+"stamp": "2020324010417",
+"cad": "0200",
+"targets": 20005
+},
+{
+"sector": 33,
+"stamp": "2020351194500",
+"cad": "0203",
+"targets": 20001
+},
+{
+"sector": 34,
+"stamp": "2021014023720",
+"cad": "0204",
+"targets": 19997
+},
+{
+"sector": 35,
+"stamp": "2021039152502",
+"cad": "0205",
+"targets": 20006
+},
+{
+"sector": 36,
+"targets": 20006,
+"stamp": "2021065132309",
+"cad": "0207"
+},
+{
+"sector": 37,
+"stamp": "2021091135823",
+"cad": "0208",
+"targets": 20006
+},
+{
+"sector": 38,
+"stamp": "2021118034608",
+"cad": "0209",
+"targets": 20006
+},
+{
+"sector": 39,
+"stamp": "2021146024351",
+"cad": "0210",
+"targets": 20006
+},
+{
+"sector": 40,
+"stamp": "2021175071901",
+"cad": "0211",
+"targets": 20006
+},
+{
+"sector": 41,
+"stamp": "2021204101404",
+"cad": "0212",
+"targets": 20006
+},
+{
+"sector": 42,
+"stamp": "2021232031932",
+"cad": "0213",
+"targets": 20006
+},
+{
+"sector": 43,
+"stamp": "2021258175143",
+"cad": "0214",
+"targets": 20006
+},
+{
+"sector": 44,
+"stamp": "2021284114741",
+"cad": "0215",
+"targets": 20006
+},
+{
+"sector": 45,
+"stamp": "2021310001228",
+"cad": "0216",
+"targets": 20006
+},
+{
+"sector": 46,
+"stamp": "2021336043614",
+"cad": "0217",
+"targets": 20006
+},
+{
+"sector": 47,
+"stamp": "2021364111932",
+"cad": "0218",
+"targets": 20006
+},
+{
+"sector": 48,
+"stamp": "2022027120115",
+"cad": "0219",
+"targets": 20006
+},
+{
+"sector": 49,
+"stamp": "2022057073128",
+"cad": "0221",
+"targets": 20006
+},
+{
+"sector": 50,
+"targets": 20006,
+"stamp": "2022085151738",
+"cad": "0222"
+},
+{
+"sector": 51,
+"stamp": "2022112184951",
+"cad": "0223",
+"targets": 20006
+},
+{
+"sector": 52,
+"stamp": "2022138205153",
+"cad": "0224",
+"targets": 20006
+},
+{
+"sector": 53,
+"stamp": "2022164095748",
+"cad": "0226",
+"targets": 20006
+},
+{
+"sector": 54,
+"stamp": "2022190063128",
+"cad": "0227",
+"targets": 20006
+},
+{
+"sector": 55,
+"stamp": "2022217014003",
+"cad": "0242",
+"targets": 20006
+},
+{
+"sector": 56,
+"stamp": "2022244194134",
+"cad": "0243",
+"targets": 13006
+},
+{
+"sector": 57,
+"stamp": "2022273165103",
+"cad": "0245",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 58,
+"stamp": "2022302161335",
+"cad": "0247",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 59,
+"stamp": "2022330142927",
+"cad": "0248",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 60,
+"err_list": "<HTTPError 404: 'Not Found'>",
+"stamp": "2022357055054",
+"cad": "0249"
+},
+{
+"sector": 61,
+"stamp": "2023018032328",
+"cad": "0250",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 62,
+"stamp": "2023043185947",
+"cad": "0254",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 63,
+"stamp": "2023069172124",
+"cad": "0255",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 64,
+"stamp": "2023096110322",
+"cad": "0257",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 65,
+"stamp": "2023124020739",
+"cad": "0259",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 66,
+"stamp": "2023153011303",
+"cad": "0260",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 67,
+"stamp": "2023181235917",
+"cad": "0261",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 68,
+"stamp": "2023209231226",
+"cad": "0262",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 69,
+"stamp": "2023237165326",
+"cad": "0264",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 70,
+"stamp": "2023263165758",
+"cad": "0265",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 71,
+"stamp": "2023289093419",
+"cad": "0266",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 72,
+"stamp": "2023315124025",
+"cad": "0267",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 73,
+"stamp": "2023341045131",
+"cad": "0268",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 74,
+"stamp": "2024003055635",
+"cad": "0269",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 75,
+"stamp": "2024030031500",
+"cad": "0270",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 76,
+"stamp": "2024058030222",
+"cad": "0271",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 77,
+"stamp": "2024085201119",
+"cad": "0272",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 78,
+"err_list": "<HTTPError 404: 'Not Found'>",
+"stamp": "2024114025118",
+"cad": "0273"
+},
+{
+"sector": 79,
+"stamp": "2024142205832",
+"cad": "0274",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 80,
+"stamp": "2024170053053",
+"cad": "0275",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 81,
+"stamp": "2024196212429",
+"cad": "0276",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 82,
+"stamp": "2024223182411",
+"cad": "0278",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 83,
+"stamp": "2024249191853",
+"cad": "0280",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 84,
+"stamp": "2024274222008",
+"cad": "0281",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 85,
+"stamp": "2024300212641",
+"cad": "0282",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 86,
+"stamp": "2024326142117",
+"cad": "0283",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 87,
+"stamp": "2024353092137",
+"cad": "0284",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 88,
+"stamp": "2025014115807",
+"cad": "0285",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 89,
+"stamp": "2025042113628",
+"cad": "0286",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 90,
+"stamp": "2025071122000",
+"cad": "0287",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 91,
+"stamp": "2025099153000",
+"cad": "0288",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 92,
+"err_list": "<HTTPError 404: 'Not Found'>",
+"stamp": "2025127075000",
+"cad": "0289"
+},
+{
+"sector": 93,
+"stamp": "2025154050500",
+"cad": "0290",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 94,
+"stamp": "2025180145000",
+"cad": "0291",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 95,
+"stamp": "2025206162959",
+"cad": "0292",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 96,
+"err_list": "<HTTPError 404: 'Not Found'>",
+"stamp": "2025232030459",
+"cad": "0293"
+},
+{
+"sector": 97,
+"stamp": "2025258001959",
+"cad": "0294",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 98,
+"stamp": "2025312202959",
+"cad": "0298",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 99,
+"stamp": "2026005125623",
+"cad": "0300",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 100,
+"stamp": "2026033082000",
+"cad": "0302",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 101,
+"stamp": "2026060005000",
+"cad": "0303",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 102,
+"stamp": "2026086090000",
+"cad": "0304",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 103,
+"stamp": "2026111101500",
+"cad": "0305",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 104,
+"stamp": "2026137223500",
+"cad": "0306",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 105,
+"stamp": "2026164183000",
+"cad": "0307",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 106,
+"stamp": "2026192185000",
+"cad": "0308",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 107,
+"stamp": "2026221103959",
+"cad": "0309",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 108,
+"stamp": "2026250081459",
+"cad": "0310",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 109,
+"stamp": "2026277215959",
+"cad": "0311",
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 110,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 111,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 112,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 113,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 114,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 115,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 116,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 117,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 118,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 119,
+"err_list": "<HTTPError 404: 'Not Found'>"
+},
+{
+"sector": 120,
+"err_list": "<HTTPError 404: 'Not Found'>"
+}
+]
