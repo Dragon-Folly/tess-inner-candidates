@@ -1,0 +1,16 @@
+.venv*/
+__pycache__/
+*.egg-info/
+.DS_Store
+# large downloads made by the scripts
+data/lc/
+data/lc_fgk/
+data/lc_md/
+data/lc_toi/
+data/tpf/
+data/prf/
+data/external/
+results/fgk/
+results/mdwarf*/
+results/toihost/
+results/*.pkl
