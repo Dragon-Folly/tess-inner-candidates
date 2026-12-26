@@ -10,6 +10,9 @@ data/lc_toi/
 data/tpf/
 data/prf/
 data/external/
+data/gaia_dr4/
+data/mist/
+data/target/companions_*.csv
 results/fgk/
 results/mdwarf*/
 results/toihost/

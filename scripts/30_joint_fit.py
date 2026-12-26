@@ -6,7 +6,7 @@ import sys, json, time, numpy as np, pathlib, emcee, batman
 from transitsearch import clean, vet, fit
 CFG = {
  "1892": dict(tic=63698669, b=(9.550597, 1363.10218, 0.139), c=(29.3505, 3202.52, 0.207), ttv=False, mask=[(3000, 1364.63, 0.24), (3000, 4269.36, 0.2)], R=(0.7953, 0.0424), M=(0.950, 0.121), rho=(2.663, 0.589), T=(5431, 125), u=(0.33, 0.23)),
- "4298": dict(tic=146282666, b=(9.9950089, 1389.334, 0.204), c=(28.8963, 1398.40, 0.33), ttv=[1398.40, 2120.66, 4201.32, 4230.14, 4259.08, 4287.90], mask=[(3000, 2116.48, 0.2), (3000, 4236.90, 0.2)], R=(1.2206, 0.0574), M=(1.14, 0.154), rho=(0.884, 0.202), T=(6090, 133), u=(0.25, 0.28))}
+ "4298": dict(tic=146282666, b=(9.9950089, 1389.334, 0.204), c=(28.8963, 1398.40, 0.33), ttv=[1398.40, 2120.66, 4201.32, 4230.14, 4259.08, 4287.90], mask=[(3000, 2116.48, 0.2), (3000, 4236.90, 0.2)], R=(1.266, 0.056), M=(0.905, 0.057), rho=(0.628, 0.092), T=(6000, 136), u=(0.25, 0.28))}      # star of TOI-4298: 55_star.py
 key, mode, NSTEP = sys.argv[1], (sys.argv[2:] + ["prior"])[0], int((sys.argv[3:] + ["6000"])[0]); C = CFG[key]; tic = C["tic"]; BIN = 10/1440.; HALF = 0.42; SS = 5
 z = np.load(f"data/lc_short/tic{tic}.npz"); d = dict(time=z["time"], flux=z["flux"], sector=z["sector"], quality=z["quality"]); Pb, Tb, Db = C["b"]; Pc, Tc, Dc = C["c"]; tc = np.array(C["ttv"]) if C["ttv"] else None
 def offc(t): return vet.phase_offset(t, Pc, Tc)[0] if tc is None else (t[:, None] - tc)[np.arange(len(t)), np.abs(t[:, None] - tc).argmin(1)]

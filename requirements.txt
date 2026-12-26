@@ -13,3 +13,4 @@ requests==2.34.2
 typst==0.15.2
 transitleastsquares==2.3.0
 setuptools==84.2.1
+pymupdf==2.3
