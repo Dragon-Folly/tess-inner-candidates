@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "TESS inner candidates: code and data for TOI-4298 and TOI-1892"
+type: software
+authors:
+  - family-names: Karu
+    given-names: Vir
+version: "2.0.0"
+date-released: "2026-12-25"
+repository-code: "https://github.com/Dragon-Folly/tess-inner-candidates"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - exoplanets
+  - TESS
+  - Gaia DR4
+  - transit photometry
+  - TOI-4298
+  - TOI-1892
+preferred-citation:
+  type: report
+  title: "Two sub-Neptunes around the metal-poor star TOI-4298, validated with Gaia DR4 photometry"
+  authors:
+    - family-names: Karu
+      given-names: Vir
+  year: 2026
+  month: 12
+  url: "https://github.com/Dragon-Folly/tess-inner-candidates/blob/main/paper/paper.pdf"
+  notes: "Draft of 25 December 2026, not peer reviewed"
