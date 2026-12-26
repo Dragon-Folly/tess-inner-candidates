@@ -1,68 +1,77 @@
-# Two inner planet candidates around TOI-1892 and TOI-4298
+# Two sub-Neptunes around TOI-4298
 
-A blind search of 5,857 stars observed by NASA's TESS satellite, and a close look at the two best signals it ended with.
+NASA's TESS satellite sees two repeating dips in the light of TOI-4298, a star 125 parsecs away. A faint star right next to it could have caused them. Brightness measurements by ESA's Gaia satellite now show that it did not, and that leaves two planets as the explanation.
 
-**[Read the paper (PDF)](paper/paper.pdf)** · [Structured report](REPORT.md) · [Predicted transit times for 2027](results/next_transits.csv)
+**[Read the paper (PDF)](paper/paper.pdf)** · [Survey report (PDF)](paper/survey_report.pdf) · [Structured summary](REPORT.md) · [Predicted transits for 2027](results/next_transits.csv)
 
-> **Status.** Candidates, not confirmed planets. Not peer reviewed. The search, the code and the text were produced autonomously by Claude Opus 5.6, an AI model, and no person has checked them independently.
+> **Status, 25 December 2026.** Draft, not peer reviewed. An AI model (Claude Opus 5.6) chose the methods, wrote the code and drafted the text. The author, Vir Karu, has not yet finished checking it, and no independent expert has. The planets are validated statistically; their masses have not been measured.
 
-| | TOI-1892 | TOI-4298 |
+| | TOI-4298 b | TOI-4298 c |
 |---|---|---|
-| Period | 9.55059 ± 0.00003 d | 9.99501 ± 0.00002 d |
-| Transit depth | 278 ± 30 ppm | 250 ± 21 ppm |
-| Radius, if a planet | 1.44 ± 0.11 R⊕ | 2.10 ± 0.13 R⊕ |
-| S/N in the blind search | 8.1 | 11.8 |
-| False-positive probability | 2.4% | 0.5% |
-| Main open question | weak signal; faint dip at phase 0.5 | faint star 6″ away not excluded |
+| Orbital period | 9.99500 ± 0.00002 d | 28.896 d on average, drifting by hours |
+| Radius | 2.17 ± 0.13 R⊕ | 2.83 ± 0.16 R⊕ |
+| Transit depth | 249 ± 21 ppm | 422 ± 30 ppm |
+| Eclipse the neighbour star would need | 7.3% | 12% |
+| Eclipse measured by Gaia | −0.06 ± 0.14% | 0.34 ± 0.27% |
+| False-positive probability | 0.002% | 0.0006% |
 
-![Transits of TOI-1892 folded on the 9.55-day period (left) and on TOI-1892.02 (right)](figures/folded_toi1892.png)
+![Brightness of the neighbour star measured by Gaia during transits, against the eclipse that would be needed](figures/gaia_neighbours_toi4298.png)
 
-## Neither signal is a new discovery
+## What is new, and what is not
 
-Both periods were public before this work. [eumemic/exoplanets](https://github.com/eumemic/exoplanets) listed both on 8 October 2026, the first in a table of raw detections and the second as a candidate. [theosteige/astra-exoplanets](https://github.com/theosteige/astra-exoplanets) measured the TOI-1892 signal on 13 December 2026, and [kevinlizarazo/tess-hunt](https://github.com/kevinlizarazo/tess-hunt), [Daniel](https://zenodo.org/records/25210788) and [byrohan/wonder](https://github.com/byrohan/wonder) looked at the one of TOI-4298. This repository adds an independent detection and one complete set of tests for each. The other credible signals in the survey were also known; the paper credits them in Appendix C.
+**Not new: the signals.** TESS lists the outer one as TOI-4298.01. [kevinlizarazo/tess-hunt](https://github.com/kevinlizarazo/tess-hunt) and the ExoFOP user basayodelcastillo found its true period. [eumemic/exoplanets](https://github.com/eumemic/exoplanets) listed the inner one on 8 October 2026, and tess-hunt, [Daniel](https://zenodo.org/records/25210788) and [byrohan/wonder](https://github.com/byrohan/wonder) studied it before this work. The Gaia test itself was introduced by [Panahi et al. (2022)](https://doi.org/10.1051/0004-6361/202244207).
 
-## How reliable is the search?
+**New: the evidence that they are planets.** We found no earlier publication that uses Gaia's fourth data release (2 December 2026) to test the neighbour of TOI-4298. The paper adds that test for both signals, limits on unseen companion stars, and new parameters for the star, which is old and poor in metals.
 
-- Of the 439 known TESS candidates in the sample that should have an S/N above 15, it recovered 369 (84%). Another 41 were detected but failed one of the quality cuts, and 29 were not detected ([list](results/known_recovery.csv)).
-- 18,942 scrambled light curves predict 20 ± 3 false alarms among the 514 signals found. At the strength of the TOI-1892 signal, one or two are expected in the whole survey.
+## The search behind it
+
+The signal of TOI-4298 b came out of a blind search of 5,857 stars. The [survey report](paper/survey_report.pdf) describes it, including a weaker planet candidate at 9.55 days around TOI-1892.
+
+- Of the 439 known TESS candidates in the sample that should have an S/N above 15, the search recovered 369 (84%). Another 41 were detected but failed one of the quality cuts, and 29 were not detected ([list](results/known_recovery.csv)).
+- 18,942 scrambled light curves predict 20 ± 3 false alarms among the 514 signals found. For signals as strong as TOI-4298 b (S/N above 10), they predict 0.5 ± 0.5.
 - Every signal that passed the cuts but matched no public list automatically is in [this table](results/unlisted_diagnostics.csv), with our verdict on it.
 
 ## What is here
 
 | Folder | Content |
 |---|---|
-| `paper/` | the paper (PDF, Typst source, table values) |
+| `paper/` | paper and survey report (PDF, Typst source, table values) |
 | `figures/` | all figures as PDF and PNG |
 | `results/` | detections, fits, test results, predicted transits |
 | `data/` | the two light curves, star samples and Gaia neighbours |
-| `src/transitsearch/` | cleaning, transit search, vetting, pixel modelling |
-| `scripts/` | numbered in the order they were written: 00–27 samples, downloads, searches and lists of earlier claims; 28–37 and 43–48 tests; 38–42 tables, figures and predictions |
+| `src/transitsearch/` | cleaning, transit search, vetting, pixel modelling, Gaia epoch data |
+| `scripts/` | numbered in the order they were written: 00–27 samples, downloads and searches; 28–37 and 43–48 tests; 38–42 tables and figures; 49–62 the Gaia tests, the star and planet c |
 
-## Rebuild the figures and the paper
+## Check it yourself
 
 ```bash
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt -e .
-.venv/bin/python scripts/40_figures.py
-.venv/bin/python scripts/42_paper_values.py
-.venv/bin/python -c "import typst; typst.compile('paper/paper.typ', output='paper/paper.pdf', root='.')"
+.venv/bin/python scripts/60_fetch_inputs.py gaia              # Gaia files from ESA, 10 to 30 minutes
+.venv/bin/python scripts/59_host_motion.py                    # does the star itself wobble?
+.venv/bin/python scripts/43_transit_times.py 4298             # transit times of planet c
+.venv/bin/python scripts/30_joint_fit.py 4298 prior 6000      # joint transit fit, several minutes
 ```
 
-Repeat the main measurements from the included light curves:
+Rebuild the figures and both papers from the stored results:
 
 ```bash
-.venv/bin/python scripts/test_bls.py                         # search code against Astropy
-.venv/bin/python scripts/30_joint_fit.py 1892 prior 6000     # joint transit fit, a few minutes
-.venv/bin/python scripts/43_transit_times.py 4298            # transit times of TOI-4298.01
-.venv/bin/python scripts/46_edges.py 1892                    # do transits near data gaps carry the signal?
+.venv/bin/python scripts/40_figures.py
+.venv/bin/python scripts/53_gaia_figure.py 4298
+.venv/bin/python scripts/42_paper_values.py
+.venv/bin/python -c "import typst; [typst.compile(f'paper/{n}.typ', output=f'paper/{n}.pdf', root='.') for n in ('paper', 'survey_report')]"
 ```
 
-[`scripts/run_targets.sh`](scripts/run_targets.sh) lists the exact command for every test of the two stars.
+[`scripts/run_targets.sh`](scripts/run_targets.sh) lists the exact command for every test. The pixel tests and the Gaia test of the neighbours also need the TESS pixel files, which `scripts/16_get_tpf.py` fetches (about 1 GB). The false-positive probabilities need [TRICERATOPS](https://github.com/stevengiacalone/triceratops) in a separate environment. The full survey downloads about 21,000 light curves from the public [TESS archive on AWS](https://registry.opendata.aws/collab/stsci/) and takes much longer.
 
-The full survey downloads about 21,000 light curves from the public [TESS archive on AWS](https://registry.opendata.aws/collab/stsci/) and takes much longer. The pixel tests also need the target pixel files, which `scripts/16_get_tpf.py` fetches. The false-positive probabilities need [TRICERATOPS](https://github.com/stevengiacalone/triceratops) in a separate environment, because it requires older versions of NumPy.
+## Cite and reuse
+
+Please cite the paper: Karu, V. (2026), *Two sub-Neptunes around the metal-poor star TOI-4298, validated with Gaia DR4 photometry*, draft, this repository. GitHub's "Cite this repository" button gives the reference in other formats.
+
+The code is under the [MIT licence](LICENSE). The papers, figures and result tables are under [CC BY 4.0](LICENSE-text-and-data.md): use them freely and give credit. Files taken from Gaia keep ESA's own terms.
+
+Found a mistake? Please [open an issue](https://github.com/Dragon-Folly/tess-inner-candidates/issues). Corrections from people who know the data are very welcome.
 
 ## Data and credits
 
-TESS data are from the Mikulski Archive for Space Telescopes (NASA). Stellar parameters are from the TESS Input Catalog, astrometry from ESA's Gaia DR3, and speckle limits and TOI information from ExoFOP. The paper lists all references and the other projects whose public results were used for comparison.
-
-No licence has been chosen for this repository yet.
+TESS data are from the Mikulski Archive for Space Telescopes (NASA), stellar parameters of TOI-1892 from the TESS Input Catalog. This work uses data from the ESA mission [Gaia](https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC). The SOAR image (C. Ziegler) and the CHIRON spectrum (S. Quinn) are from ExoFOP. The papers list all references.
