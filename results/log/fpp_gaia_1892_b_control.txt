@@ -1,0 +1,18 @@
+The archive web interface is performing poorly and recovery investigations are ongoing. Please consider using programmatic access: https://www.cosmos.esa.int/web/gaia-users/archive/programmatic-access
+Getting TessCut for sector 2
+Getting TessCut for sector 29
+Getting TessCut for sector 69
+Getting TessCut for sector 96
+Getting TessCut for sector 106
+Getting TessCut for sector 107
+Estimated missing stellar parameters for 38 of 51 stars from photometry. See the 'params_estimated' column of the .stars dataframe.
+removed, flagged in the TIC: ['63698670', '63698671', '63698679', '63698680']
+target pixel, first sector: [1269.35  551.5 ] aperture centre: [1269.75  551.75]
+         ID     Tmag  sep (arcsec)  fluxratio    tdepth
+0  63698669   9.9312         0.000   0.995137  0.000279
+1  63698668  15.9586        19.589   0.003770  0.073632
+2  63726165  15.2916        67.958   0.000808  0.343717
+run 0: FPP 2.862e-02 NFPP 7.989e-03 STP 2.056e-02 (32 s)
+run 1: FPP 2.683e-02 NFPP 8.484e-03 STP 1.826e-02 (27 s)
+run 2: FPP 2.896e-02 NFPP 8.114e-03 STP 2.078e-02 (28 s)
+TOI-1892 b CONTROL (SOAR only, no Gaia): FPP 2.814e-02 +- 9.4e-04; NFPP 8.196e-03 +- 2.1e-04

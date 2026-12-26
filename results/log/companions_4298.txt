@@ -1,0 +1,7 @@
+TOI-4298: companion rate (P > 2500 d) 0.300; extra noise 0.032 mas
+   still possible after SOAR and catalogue only: 36.51% of companions = 10.95% of stars
+   still possible after velocities only: 79.88% of companions = 23.96% of stars
+   still possible after positions only: 46.12% of companions = 13.83% of stars
+   still possible after all: 4.38% of companions = 1.31% of stars
+   by mass ratio, SOAR only -> all: q 0.1-0.3: 61.6% -> 13.36%, q 0.3-0.5: 33.0% -> 0.65%, q 0.5-0.7: 28.5% -> 0.38%, q 0.7-0.9: 15.6% -> 0.19%, q 0.9-1.0: 13.8% -> 0.98%
+   surviving companions: separation 5/50/95%: [37.7, 107.4, 414.6] AU; effective sample 12587

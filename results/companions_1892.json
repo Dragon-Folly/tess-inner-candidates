@@ -1,0 +1,14 @@
+{
+ "key": "1892",
+ "n": 300000,
+ "companion_rate": 0.3047953036278907,
+ "extra_noise_mas": 0.02800000000000001,
+ "passes": 90,
+ "rv_passes": 43,
+ "surviving": {
+  "SOAR and catalogue only": 0.3588233333333333,
+  "velocities only": 0.8124387318374531,
+  "positions only": 0.5019160218695177,
+  "all": 0.05638712920013941
+ }
+}

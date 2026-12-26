@@ -1,0 +1,4 @@
+source_id,sep,G,eclipse_needed_pct,n_gaia,scatter_pct,bad,n_in_dip,events,mean_change_in_dip_pct,measured_eclipse_pct,err_pct,upper_3sigma_pct,lnB,model_free_sigma
+2315199685663098112,18.8,16.44,7.4,93,0.56,0,2,2,-0.22,0.21,0.5,10.82,-4.7,8.4
+2315199720022836736,67.2,15.7,29.8,95,0.3,0,2,2,-0.31,0.36,3.9,44.3,-4.8,9.4
+2315246788569242240,72.9,16.22,53.9,95,2.0,0,2,2,-0.65,0.75,2.42,79.92,-4.8,9.1
